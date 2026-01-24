@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 body {
 	background: black;
 	text-align: center;
@@ -37,3 +38,44 @@ button {
 }
 
 
+=======
+body {
+	background: black;
+	text-align: center;
+}
+
+h1 {
+	color: white;
+}
+
+p {
+	color: white;
+
+	.secStep {
+		display: block;
+	}
+}
+
+img {
+	margin: auto;
+}
+
+input {
+	margin: auto;
+
+	.secStep {
+		display: inline-block;
+	}
+}
+
+button {
+	margin: auto;
+	display: block;
+
+	.secStep {
+		display: inline-block;
+	}
+}
+
+
+>>>>>>> 42188acfadc65132d42146446b2351eb82407a35
