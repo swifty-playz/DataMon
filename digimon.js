@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 const keyBlacklist = ['id', 'image', 'url', 'translation', 'language', 'origin'];
 const keyWhitelist = ['condition', 'description', 'skill'];
 const options = ['attributes', 'descriptions', 'fields', 'id', 'levels', 'name', 'nextEvolutions', 'priorEvolutions', 'releaseDate', 'skills', 'types', 'xAntibody', 'full data'];
@@ -426,5 +425,4 @@ function transformData(value, bool, key) {
 			return `${key} ${value} `;
 		}
 	}
->>>>>>> 42188acfadc65132d42146446b2351eb82407a35
 }
