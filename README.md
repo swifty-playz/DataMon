@@ -2,7 +2,7 @@
 
 **DataMon** is a lightweight, single-page web application built with vanilla HTML, CSS, and JavaScript. Created as a hands-on project to practice asynchronous REST API fetching and dynamic DOM manipulation, it allows users to query creature databases across multiple franchises—currently **Pokémon** and **Digimon**—from a single `index.html` entry point.
 
-🔗 **Live Demo:** swifty-playz.github.io/DataMon
+🔗 **Live Demo:** [swifty-playz.github.io/DataMon](https://swifty-playz.github.io/DataMon)
 
 ## Features
 
