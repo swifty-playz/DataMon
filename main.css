@@ -30,8 +30,23 @@ input {
 button {
 	margin: auto;
 	display: block;
+	
+	padding: 8px 12px;
+	margin-top: 5px;
+	margin-bottom: 5px;
+	font-size: 18px;
+	min-width: 120px;
+	min-height: 48px;
 
 	.secStep {
 		display: inline-block;
 	}
 }
+
+/*
+@media (max-width: 768px) {
+    body {
+		background: blue;
+	}
+}
+*/
