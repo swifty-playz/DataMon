@@ -1,3 +1,5 @@
+import { addBackButton } from './utils.js';
+
 const keyBlacklist = ['id', 'image', 'url', 'translation', 'language', 'origin'];
 const keyWhitelist = ['condition', 'description', 'skill'];
 const options = ['attributes', 'descriptions', 'fields', 'id', 'levels', 'name', 'nextEvolutions', 'priorEvolutions', 'releaseDate', 'skills', 'types', 'xAntibody', 'full data'];
@@ -51,6 +53,8 @@ export function digiHTML() {
 	printedData.style.display = "none";
 	printedData.textContent = "Looking for data...";
 	document.body.appendChild(printedData);
+	
+	addBackButton();
 
 	document.getElementById("fetchMon")
   		.addEventListener("click", fetchMon);

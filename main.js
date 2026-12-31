@@ -6,3 +6,8 @@ document.getElementById("pokemonBtn")
 
 document.getElementById("digimonBtn")
 	.addEventListener("click", digiHTML);
+	
+document.getElementById("yokaiwatchBtn")
+	.addEventListener("click", () => {
+		alert("Coming soon...");
+	});

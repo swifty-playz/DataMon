@@ -43,6 +43,12 @@ button {
 	}
 }
 
+#back {
+	min-width: 90px;
+	min-height: 36px;
+	font-size: 15px;
+}
+
 /*
 @media (max-width: 768px) {
     body {

@@ -1,3 +1,5 @@
+import { addBackButton } from './utils.js';
+
 const keyBlacklist = ['url', 'slot', 'game_index', 'effort', 'is_hidden'];
 const keyWhitelist = ['level_learned_at', 'move_learn_method'];
 const options = ['abilities', 'base_experience', 'forms', 'game_indices', 'height', 'id', 'location_area_encounters', 'moves', 'name', 'order', 'past_abilities', 'past_types', 'stats', 'types', 'weight', 'full data'];
@@ -44,6 +46,8 @@ export function pokeHTML() {
 	printedData.style.display = "none";
 	printedData.textContent = "Looking for data...";
 	document.body.appendChild(printedData);
+	
+	addBackButton();
 
 	document.getElementById("fetchMon")
   		.addEventListener("click", fetchMon);
